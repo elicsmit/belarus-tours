@@ -1305,3 +1305,115 @@ h2.section-title {
         font-size: 14px !important;
     }
 }
+/* КРАСИВАЯ ТИПОГРАФИКА В ВЕРХНЕМ БЛОКЕ WELLNESS.HTML */
+.page-banner h1 {
+    font-family: var(--font-title, 'Cormorant Garamond', Georgia, serif) !important;
+    font-size: 48px !important;
+    font-weight: 700 !important;
+    line-height: 1.15 !important;
+    margin: 12px 0 18px 0 !important;
+    color: #FFFFFF !important;
+}
+
+.page-banner p {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+    max-width: 820px !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.page-banner p strong {
+    display: inline-block !important;
+    font-size: 18px !important;
+    color: #FFFFFF !important;
+    margin-bottom: 8px !important;
+}
+
+@media (max-width: 768px) {
+    .page-banner h1 {
+        font-size: 32px !important;
+    }
+    .page-banner p {
+        font-size: 14px !important;
+    }
+    .page-banner p strong {
+        font-size: 16px !important;
+    }
+}
+.page-banner h1 {
+    font-family: 'Manrope', 'Montserrat', -apple-system, sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 44px !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1.15 !important;
+}
+
+@media (max-width: 768px) {
+    .page-banner h1 {
+        font-size: 30px !important;
+    }
+}
+.page-banner-content {
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+.page-banner h1 {
+    font-weight: 700 !important;
+    font-size: 40px !important;
+    letter-spacing: 0 !important;
+}
+
+.page-banner p {
+    text-align: center !important;
+    max-width: 680px !important;
+}
+/* АККУРАТНОЕ ОФОРМЛЕНИЕ ДЛИННОГО ТЕКСТА В БАННЕРЕ */
+.page-banner {
+    position: relative !important;
+}
+
+.page-banner::before {
+    content: '' !important;
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(90deg, rgba(16, 42, 67, 0.88) 0%, rgba(16, 42, 67, 0.65) 55%, rgba(16, 42, 67, 0.25) 100%) !important;
+    z-index: 1 !important;
+}
+
+.page-banner-content {
+    position: relative !important;
+    z-index: 2 !important;
+    text-align: left !important;
+    align-items: flex-start !important;
+}
+
+.page-banner h1 {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 38px !important;
+    letter-spacing: -0.01em !important;
+    margin: 10px 0 16px 0 !important;
+}
+
+.page-banner p {
+    text-align: left !important;
+    max-width: 640px !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.page-banner p strong {
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    color: #F6AD55 !important; /* Мягкий теплый акцент для подзаголовка */
+}
+.page-banner::before {
+    pointer-events: none !important;
+}
+
