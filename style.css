@@ -1416,4 +1416,9 @@ h2.section-title {
 .page-banner::before {
     pointer-events: none !important;
 }
+#infoModalPrice {
+    padding: 12px 16px !important;
+    background-color: #F4F7FA !important;
+    border-radius: 8px !important;
+}
 
