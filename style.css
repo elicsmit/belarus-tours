@@ -1233,3 +1233,75 @@ h2.section-title {
 .hero-content {
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75) !important;
 }
+/* КРУПНЫЙ ЧИТАЕМЫЙ ШРИФТ И ВЫДЕЛЕННЫЕ ЗАГОЛОВКИ В ОКНЕ «ПОДРОБНЕЕ» */
+.info-content-box {
+    max-width: 780px !important;
+    padding: 36px !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.info-content-box .modal-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    color: #102A43 !important;
+    line-height: 1.25 !important;
+    margin-bottom: 20px !important;
+    border-bottom: 2px solid #D9A05B !important;
+    padding-bottom: 12px !important;
+}
+
+.info-specs .spec-line {
+    font-size: 16px !important;
+    line-height: 1.55 !important;
+    color: #1F2933 !important;
+    margin-bottom: 12px !important;
+    padding: 10px 14px !important;
+    background-color: #F4F7FA !important;
+    border-radius: 8px !important;
+}
+
+.info-specs .spec-line strong {
+    color: #102A43 !important;
+    font-weight: 700 !important;
+}
+
+.info-list-title {
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    color: #102A43 !important;
+    margin: 22px 0 12px 0 !important;
+}
+
+.info-bullets li {
+    font-size: 16px !important;
+    line-height: 1.55 !important;
+    color: #1F2933 !important;
+    margin-bottom: 10px !important;
+}
+@media (max-width: 768px) {
+    .info-content-box {
+        width: 94% !important;
+        padding: 20px 16px !important;
+    }
+
+    .info-content-box .modal-title {
+        font-size: 19px !important;
+        padding-right: 28px !important; /* Чтобы заголовок не наезжал на крестик */
+        margin-bottom: 14px !important;
+    }
+
+    .info-specs .spec-line {
+        font-size: 14px !important;
+        padding: 10px 12px !important;
+    }
+
+    .info-list-title {
+        font-size: 16px !important;
+        margin: 16px 0 10px 0 !important;
+    }
+
+    .info-bullets li {
+        font-size: 14px !important;
+    }
+}
